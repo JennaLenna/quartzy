@@ -100,6 +100,10 @@ Once the pre-show began to ramp up, Breeze searched for ways to disconnect and c
 > We didn’t win last season because we were good, we won by default. It’s a lot different now. And quite frankly, I don’t give a darn about winning anyway.
 > -Breeze to Connie during the first gala of the season
 
+> [!thumb-left]
+> ![[breeze getting drunk.jpg]]
+> Breeze drinking at one of the pre-season galas.
+
 During the first round of [[Favorite Contestant Awards]], she and Arlo received an award for being the show's first veterans to compete again. Because she was too drunk to fully accept the award, Arlo carried the most of their post-award interview. When asked where her priorities lay given her prior knowledge of what the competition would be like, Breeze answered, "Not die."[^notey] 
 
 She treated much of Season 9 as unimportant and showed an overall disinterest in competing well. She was also seen frequently antagonizing the other contestants and showing little regard for their own feelings. During her interviews, she no longer completely avoided the subject of Marcus's murder, but rather shared that there would not be much to say, because nobody watching had actually been there and would therefore never understand exactly what took place. She also became obsessed with keeping the fact that she hadn't killed him secret, panicking whenever it looked like someone suspected something different. She continued to treat others poorly into the main segment of the show, retaining a generally unserious attitude and refusing to be helpful beyond ensuring that any opposing contestants she didn't like wouldn't gain the upper hand. She became more serious, however, when mentioning to the rest of her team towards the beginning that someone will definitely die this year. She kept to herself the notion that it was probably her, assuming that she wouldn't have been nominated to come back unless [[Mike Switch|Mike]] intended to get rid of her for good. It is never directly confirmed whether or not this is true.
