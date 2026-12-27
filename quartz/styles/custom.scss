@@ -1,3 +1,58 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+/* Classic Left-Aligned Wiki Infobox */
+.callout[data-callout="infobox"] {
+  float: left;
+  width: 280px;
+  margin: 0 1.5rem 1rem 0;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  background-color: var(--light);
+  font-size: 0.9rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+
+  .callout-title {
+    background-color: var(--secondary);
+    color: var(--light);
+    padding: 0.6rem 0.8rem;
+    font-weight: bold;
+    justify-content: center;
+    border-radius: 5px 5px 0 0;
+
+    .callout-icon {
+      display: none; // Hides the default callout icon
+    }
+  }
+
+  .callout-content {
+    padding: 0.5rem 0.8rem;
+
+    table {
+      width: 100%;
+      margin: 0;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 0.35rem 0.25rem;
+      border-bottom: 1px solid var(--lightgray);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+  }
+}
+
+/* Stack normally on small phone screens so text doesn't get squished */
+@media (max-width: 768px) {
+  .callout[data-callout="infobox"] {
+    float: none;
+    width: 100%;
+    margin: 0 0 1.5rem 0;
+  }
+}
