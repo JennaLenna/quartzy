@@ -92,7 +92,31 @@ After her interview ended, Breeze was confronted by Charli, who was hurt and ang
 Once her contract ended and she was free to do what she wanted, Breeze bought a home in a remote location in Alaska, where she lived out the next two years of her life. She cut contact with everyone she knew, and never apologized to her parents. She contemplated calling Charli, but had no idea what she would even say if she did. She occasionally tuned into Arlo's livestreams, as well, but ultimately told herself that nobody in her life would want anything to do with her considering everything that had happened. She was prepared to retain this mindset for as long as she remained there, which looked indefinite. 
 
 ### Season 9
-Did die. Still not quite over that, unfortunately.
+Upon finding out she was nominated by [[Leon Sandin]] to participate as a returning contestant on [[Season 9]], Breeze showed signs of anger and panic and shorly after, called [[Arlo Sandin|Arlo]] to lament. While she had not recieved direct confirmation that they would be competing, she knew they likely were due to their involvement and relation as a sibling to Leon. The two of them shared a conversation in which she told Arlo she "was going to kill Leon" whilst also desperately searching for a solution. When Arlo revealed that they were also unhappy with the current state of things, and that their relationship with Leon was much more unbalanced than it appeared on the surface, she realized that the two of them had more in common than she initially assumed, and began to view them as someone she could almost be friends with. 
+
+Once the pre-show began to ramp up, Breeze searched for ways to disconnect and cope with her fear of being back on the show. She was seen frequently drinking at any major event and refusing to carry on most conversations. During the first gala of the season, she became so intoxicated that she got into a fistfight with contestant [[Don Harlow]] after he began talking about the previous season and attempting to push her anger. The fight caused the event to end early. She received a black eye from the fight and showed no signs of regretting it. 
+
+> [!quote]
+> We didn’t win last season because we were good, we won by default. It’s a lot different now. And quite frankly, I don’t give a darn about winning anyway.
+> -Breeze to Connie during the first gala of the season
+
+During the first round of [[Favorite Contestant Awards]], she and Arlo received an award for being the show's first veterans to compete again. Because she was too drunk to fully accept the award, Arlo carried the most of their post-award interview. When asked where her priorities lay given her prior knowledge of what the competition would be like, Breeze answered, "Not die."[^notey] 
+
+She treated much of Season 9 as unimportant and showed an overall disinterest in competing well. She was also seen frequently antagonizing the other contestants and showing little regard for their own feelings. During her interviews, she no longer completely avoided the subject of Marcus's murder, but rather shared that there would not be much to say, because nobody watching had actually been there and would therefore never understand exactly what took place. She also became obsessed with keeping the fact that she hadn't killed him secret, panicking whenever it looked like someone suspected something different. She continued to treat others poorly into the main segment of the show, retaining a generally unserious attitude and refusing to be helpful beyond ensuring that any opposing contestants she didn't like wouldn't gain the upper hand. She became more serious, however, when mentioning to the rest of her team towards the beginning that someone will definitely die this year. She kept to herself the notion that it was probably her, assuming that she wouldn't have been nominated to come back unless [[Mike Switch|Mike]] intended to get rid of her for good. It is never directly confirmed whether or not this is true.
+
+> [!quote]
+> Everyone assumes that I possess some kind of elite knowledge because I was here before. How do I get it across to you that don't? That I literally suck at this and never should've been picked?"
+> Ahem, you killed someone?
+> Ah yeah, almost forgot about that part. Why didn't you say so sooner?
+> -Breeze to Connie mid-Season 9
+
+As the competition intensifies and the team finds themselves in last place, Leon ends up joining the team in hopes of helping them gain the upper hand. While the other sponsors were reportedly in on this and came to the island as well, Leon is seen interacting with his team the most on camera. His arrival rekindles Arlo and [[Connie Byer|Connie's]] desire to win, which in turn agitates Breeze further and leads her to lash out at both of them for their sudden change in behavior. She also admits to Connie that she didn't actually kill Marcus, but instead of avoiding Connie afterwards, their relationship stays relatively the same for much of the time afterwards. She disregards most of Leon's strategies and calls him a psychopath for blowing up one of the main facilities and causing an island-wide power outage. 
+
+As a result of the power outage, Breeze, Arlo, and [[Jex Pratt|Jex]] team up with [[Silas Snow|Silas]] from [[Evander Richards|Richards's]] team in an attempt to strike [[Elle Switch|Elle's]] team and take their land. The attempt goes well enough that both teams gain enough land to put them higher in the rankings. Leon calls a celebration the following night and leaves the group to enjoy the evening and spend it however they wish. Breeze and Arlo both find themselves out on the back balcony of their team meetinghouse and reportedly share a deep conversation in which Breeze admits she sometimes grows tired of being a terrible person, acknowledging that Arlo is probably one of the best people she's met due to their immense kindness and generosity on and off-camera. Evidence suggests they may have hooked up that night, but it remains unconformed.
+
+The next morning, Breeze was seen arguing with Arlo. When Connie and Jex entered the room and asked what the problem was, they both began frantically trying to cover it up and insisting that nothing was going on. Jex told them that the camera crews were set to arrive in several minutes, which sent Breeze and Arlo into a panic, demanding to talk to Leon and tell him to call it off.
+
+Later in the day, the competition reaches a dramatic climax, and Breeze's death follows. It's debated by the imaginary fanbase whether she consciously chose to sacrifice herself to save the group, or if she truly believed she was just going to die anyways and went for it. Her secret of having not killed Marcus remains a secret for the forseeable future, and with the show over anyway, the audience gradually lets it go.
 
 ## Relationships
 
@@ -131,11 +155,13 @@ The full extent of their relationship remained ambiguous, with hints that they m
 Breeze harbors an immense distrust towards [[Mike Switch|Mike]], having seen what he is capable of and his refusal to stop things when people get hurt. She typically disasocciates from him whenever they are in the same room, but is not afraid to call him out repeatedly. She has shown him no clear empathy, believing his problems are his own fault and therefore unworthy of sympathy.
 
 ## Trivia
--Breeze was originally a character I came up with during one of my late-night cereal sessions on the front steps when I imagined myself in the world seeing a character across the street that would probably kill on sight. I later developed her design while sketching out the initial group photo, upon realizing one of the people in the reference carried the exact expression I imagined her having. Her hairstyle was inspired by Sunni from Osora because I was bored and needed ideas.
--Breeze likes rainy and overcast weather the most; this is one of the reasons she picked Alaska as her home after [[Season 8]] ended.
 
-## References
+- Breeze was originally a character I came up with during one of my late-night cereal sessions on the front steps when I imagined myself in the world seeing a character across the street that would probably kill on sight. I later developed her design while sketching out the initial group photo, upon realizing one of the people in the reference carried the exact expression I imagined her having. Her hairstyle was inspired by Sunni from Osora because I was bored and needed ideas.
+- Breeze likes rainy and overcast weather the most; this is one of the reasons she picked Alaska as her home after [[Season 8]] ended.
+- Breeze is the only character that I consistently draw with square pupils, because of the cartoon-y qualities it gives to her appearance. This was a stylistic choice that I hope mirrors her personality and dynamic with other characters, which can come off as overly cartoony or otherwise performative.
+
 [^1]: Main book, [[The 4 Phantoms]]
 [^2]: Quote by Brenna
 [^3]: This part does not appear in the actual book, and I haven't even written up this scene anyway. However, I'm certain that she does end up saying it, so just take my word for it on this one.
 [^4]: Because I say so
+[^notey]: [[Favorite Contestant Awards Chapter|Favorite Contestant Awards]]
