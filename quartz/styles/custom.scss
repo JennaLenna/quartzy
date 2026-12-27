@@ -105,3 +105,65 @@
     }
   }
 }
+
+
+.callout[data-callout="thumb-right"],
+.callout[data-callout="thumb-left"] {
+  width: 240px;
+  padding: 0.4rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 5px;
+  background-color: var(--light);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--darkgray);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+
+  /* Hide the default callout title bar */
+  .callout-title {
+    display: none;
+  }
+
+  .callout-content {
+    padding: 0;
+
+    p {
+      margin: 0;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 3px;
+      margin-bottom: 0.4rem;
+    }
+
+    /* Caption styling */
+    p:last-child:not(:first-child) {
+      padding: 0 0.25rem 0.2rem 0.25rem;
+      color: var(--gray);
+    }
+  }
+}
+
+.callout[data-callout="thumb-right"] {
+  float: right;
+  margin: 0.25rem 0 1rem 1.5rem;
+}
+
+.callout[data-callout="thumb-left"] {
+  float: left;
+  margin: 0.25rem 1.5rem 1rem 0;
+}
+
+/* Stack cleanly on mobile screens */
+@media (max-width: 768px) {
+  .callout[data-callout="thumb-right"],
+  .callout[data-callout="thumb-left"] {
+    float: none;
+    width: 100%;
+    max-width: 320px;
+    margin: 1rem auto;
+  }
+}
