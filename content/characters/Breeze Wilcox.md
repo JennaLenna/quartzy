@@ -55,7 +55,9 @@ While not the villain of the story, she is an inherently bad person with no rede
 Breeze was born to [[Jake Wilcox]] and [[Brenda Wilcox]] and grew up in Oak Park, Illinois, right on the border of Chicago. She was an only child and reportedly had a strained relationship with her parents. Despite giving her a relatively stable life, they got into frequent fights with her and ultimately led her to decide that they didn't truly care about her, a decision she made rashly without truly considering all sides. She formed many friendships throughout her childhood, but they rarely stuck and she became used to leaving them when things became tense or uncomfortable.
 
 ### Season 8
-When she was 17, she decided she was better off without her family and ran away from home. She planned on finding work somewhere in Chicago and building a new life for herself, but lacked the direction to make any of those things happen. After several days on the streets, she was found by [[Douglass]], who at the moment was in the market for [[Season 8]] nominees and was eager to claim her as their own, promising riches and fame that sounded too good to be true. Unaware of the full extent that things would come to, Breeze signed on instantly. 
+[[Season 8]] can most accurately be described as Breeze's good girl era, as it gave the profound illusion that she was a good person perfectly capable of redemption, until the end where she ultimately reverted to her old ways.
+
+When she was 17, she decided she was better off without her family and ran away from home. She planned on finding work somewhere in Chicago and building a new life for herself, but lacked the direction to make any of those things happen. After several days on the streets, she was found by [[Douglass]], who at the moment was in the market for Season 8 nominees and was eager to claim her as their own, promising riches and fame that sounded too good to be true. Unaware of the full extent that things would come to, Breeze signed on instantly. 
 
 Once Breeze was active part of the show, Douglass instantly began developing a story for her to ensure the audience cared about her. They presented her as a girl who has been severely abused by her parents and ultimately kicked out of her home and left on the streets for several weeks, earning deep sympathy from the audience early on. They then encouraged her to embrace the rich, pampered lifestyle, depositing endless amounts of money into her bank account and having a camera crew follow her around as she bought expensive items to show the contrast between the old her and the life she had now been given. The majority of everything that took place during this period was extremely staged, but Douglass had enough experience at fabricating stories to make it seem convincing. Despite knowing the entire story was blatantly false, Breeze was afraid to challenge it, instead perpetuating the lie. 
 
@@ -89,7 +91,7 @@ Breeze was eventually released and did not face any reprecussions for Marcus's m
 
 After her interview ended, Breeze was confronted by Charli, who was hurt and angry. She demanded to know why Breeze had ignored her calls and avoided her since the murder, certian that there was some extra piece to the story that she hadn't yet received. Breeze deflected her, saying it wasn't up for discussion, but Charli continued to push, telling her that she thought they were friends. Breeze then became angry back and began gaslighting her and saying that they had never been friends. Stunned, Charli left, and they never spoke since.
 
-Once her contract ended and she was free to do what she wanted, Breeze bought a home in a remote location in Alaska, where she lived out the next two years of her life. She cut contact with everyone she knew, and never apologized to her parents. She contemplated calling Charli, but had no idea what she would even say if she did. She occasionally tuned into Arlo's livestreams, as well, but ultimately told herself that nobody in her life would want anything to do with her considering everything that had happened. She was prepared to retain this mindset for as long as she remained there, which looked indefinite. 
+Once her contract ended and she was free to do what she wanted, Breeze bought a home in a remote location in Alaska, where she lived out the next two years of her life. She cut contact with everyone she knew, and never apologized to her parents. She contemplated calling Charli, but had no idea what she would even say if she did. She occasionally tuned into Arlo's livestreams as well, but ultimately told herself that nobody in her life would want anything to do with her considering everything that had happened. She was prepared to retain this mindset for as long as she remained there, which looked indefinite. 
 
 ### Season 9
 Upon finding out she was nominated by [[Leon Sandin]] to participate as a returning contestant on [[Season 9]], Breeze showed signs of anger and panic and shorly after, called [[Arlo Sandin|Arlo]] to lament. While she had not recieved direct confirmation that they would be competing, she knew they likely were due to their involvement and relation as a sibling to Leon. The two of them shared a conversation in which she told Arlo she "was going to kill Leon" whilst also desperately searching for a solution. When Arlo revealed that they were also unhappy with the current state of things, and that their relationship with Leon was much more unbalanced than it appeared on the surface, she realized that the two of them had more in common than she initially assumed, and began to view them as someone she could almost be friends with. 
@@ -148,15 +150,34 @@ It remains unconfirmed whether or not these two hooked up towards the end of the
 She forking hates him. Nuff said.
 
 ### Marcus
-The full extent of their relationship remained ambiguous, with hints that they may have held romantic feelings towards each other, but the only thing explicitly mentioned was that they had a close friendship. 
+Breeze and [[Marcus]] were known to have a close friendship that lasted even through intense competition and rivalry among teams. They often joked about production nonsense whenever possible, looking for ways to make light of their situation. The full extent of their relationship remained ambiguous, with hints that they may have held romantic feelings towards each other, but the only thing explicitly mentioned was that they had a strong friendship. Even if Marcus hadn't died, Breeze still planned on cutting contact with him after opening up to him about her life, convinced that he would find a way to use it against her and deciding that the only reasonable solution was to cut him off emotionally. 
+
+She harbors intense grief after his death and keeps several photos of them together, but rarely turns them over or looks at them, knowing it will only dredge up old memories. She avoids talking about him during much of [[Season 9]].
+
+### Charli
 
 > [!quote]
 > I think you need to lower your expectations. Because if all that constitutes a friend, how are you supposed to find any real ones?
 > -Breeze to Charli after her final interview post-Season 8
 
-### Mike
+Breeze and [[Charli Shroeter|Charli]] had a strong friendship for the majority of the show. Breeze was grateful for her friendliness and generosity, and they talked often. After [[Marcus|Marcus's]] death, she knew Charli would see through her confession if they continued to talk, so she went out of her way to avoid her and hoped it would never be addressed. She was confronted after her post-[[Season 8]] interview and lashed out at Charli, telling her they weren't friends and to leave her alone. Charli left and they didn't speak since, though Breeze had considered apologizing for months afterward. 
 
+During [[Season 9]], she continued to avoid Charli and became tense whenever they were in the same room, closing off emotionally and refusing to talk to her as if they had never known each other. 
+
+### Mike
 Breeze harbors an immense distrust towards [[Mike Switch|Mike]], having seen what he is capable of and his refusal to stop things when people get hurt. She typically disasocciates from him whenever they are in the same room, but is not afraid to call him out repeatedly. She has shown him no clear empathy, believing his problems are his own fault and therefore unworthy of sympathy.
+
+### Connie
+Breeze has been seen antagonizing and annoying [[Connie Byer|Connie]] since the moment they met, but the two of them have also showed signs of friendship throughout their time on [[Season 9]]. When Breeze admits to Connie that she is not actually the one responsible for Marcus's death, she retains her initial relationship with her, marking the first real instance in which she does not avoid someone after sharing sensitive information with them. 
+
+### Jex
+Breeze and [[Jex Pratt|Jex]] have reportedly not gotten along, and Jex has shown strong signs of hating her due to her unserious attitude towards the show and antagonizement of everyone. She does not seem unaffected by his hatred of her, rather accepting things for what they are. Their relationship never improves over the course of the story. 
+
+### Don 
+Breeze retains an immense hatred towards [[Don Harlow|Don]] that does not improve. This is primarily due to Don's relationship as a brother to [[Garrett]], and also his desire to provoke her about what transpired during [[Season 8]]. It remains unconfirmed whether or not Don knew the truth about Breeze's confession. 
+
+### Silas
+Breeze and [[Silas Snow|Silas]] carry a rivalry for the majority of [[Season 9]], as Silas deliberately annoys her and finds ways to get under her skin. During the power outage towards the end of the season, they formed a temporary alliance in hopes of taking land from [[Don Harlow|Don's]] team, as neither of them liked Don and wanted to see him fail above all else. This alliance eventually fizzled out, as the two of them found it increasingly difficult to get along long-term. 
 
 ## Trivia
 
