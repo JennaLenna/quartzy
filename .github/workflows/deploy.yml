@@ -1,0 +1,6 @@
+on:
+  push:
+    branches: [v5]
+steps:
+  - uses: actions/checkout@v7
+  - uses: quartz-community/action@v1
