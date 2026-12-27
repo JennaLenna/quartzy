@@ -19,7 +19,7 @@ title: Breeze Wilcox
 > You clearly know nothing about winning. It is *not* fun. Like at all!
 > -Breeze to Connie
 
-**Breeze Wilcox** is known primarily for her history as a contestant on [[Ride or Die]], joining in [[Season 8]] when [[Douglass]] found her and portrayed her to the audience as an abuse survivor kicked out of her own home. She formed deep bonds with fellow contestants [[Marcus]] and [[Charli Shroeter|Charli]], but during the main segment of the show, Marcus was found dead, and Breeze confessed to his murder. Following her release, she avoided the subject and mocked her audience for believing the story Douglass had fabricated about her. Once her contract was over, she isolated herself from everyone and spent the next two years at a remote location in Alaska. 
+**Breeze Wilcox** is known primarily for her history as a contestant on [[Ride or Die]], joining in [[Season 8]] when [[Douglass]] found her and portrayed her to the audience as an abuse survivor kicked out of her own home. She formed deep bonds with fellow contestants [[Marcus]] and [[Charli Shroeter|Charli]], but during the main segment of the show, Marcus was found dead, and Breeze confessed to his murder. Once her contract was over, she isolated herself from everyone and spent the next two years at a remote location in Alaska. 
 
 Breeze was later nominated by [[Leon Sandin]] to participate as a returning contestant on [[Season 9]]. She has been known to be incredbly upset with him over this and is repeatedly harsher to and ruder to him than she is with most others. Despite this, she retains a relatively good relationship with his sibling [[Arlo Sandin|Arlo]], which may be attributed to their shared history from Season 8. Throughout the season, she remains overly harsh to anyone who tries to talk to her and uses drinking as a means of escape from her problems. She ultimately dies of causes I have not yet decided on that happen at the end of the season, which are debated about by the theoretical fanbase for years to come.
 
@@ -96,13 +96,13 @@ Upon finding out she was nominated by [[Leon Sandin]] to participate as a return
 
 Once the pre-show began to ramp up, Breeze searched for ways to disconnect and cope with her fear of being back on the show. She was seen frequently drinking at any major event and refusing to carry on most conversations. During the first gala of the season, she became so intoxicated that she got into a fistfight with contestant [[Don Harlow]] after he began talking about the previous season and attempting to push her anger. The fight caused the event to end early. She received a black eye from the fight and showed no signs of regretting it. 
 
-> [!quote]
-> We didn’t win last season because we were good, we won by default. It’s a lot different now. And quite frankly, I don’t give a darn about winning anyway.
-> -Breeze to Connie during the first gala of the season
-
 > [!thumb-left]
 > ![[breeze getting drunk.jpg]]
 > Breeze drinking at one of the pre-season galas.
+
+> [!quote]
+> We didn’t win last season because we were good, we won by default. It’s a lot different now. And quite frankly, I don’t give a darn about winning anyway.
+> -Breeze to Connie during the first gala of the season
 
 During the first round of [[Favorite Contestant Awards]], she and Arlo received an award for being the show's first veterans to compete again. Because she was too drunk to fully accept the award, Arlo carried the most of their post-award interview. When asked where her priorities lay given her prior knowledge of what the competition would be like, Breeze answered, "Not die."[^notey] 
 
