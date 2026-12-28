@@ -1,0 +1,1 @@
+**Season 8** is the infamous backstory season that we love to hear about. I don't want to put a whole lot of information here until we know how I'm going to format each of these season pages, so I'll come back to it later.
