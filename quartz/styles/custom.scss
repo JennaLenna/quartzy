@@ -167,3 +167,57 @@
     margin: 1rem auto;
   }
 }
+
+/* 3-Column Sponsor Grid & 4-Column Contestant Grid */
+.wiki-grid-3,
+.wiki-grid-4 {
+  display: grid;
+  gap: 1.25rem;
+  margin: 1.25rem 0 1.75rem 0;
+  text-align: center;
+}
+
+.wiki-grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.wiki-grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.wiki-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  img {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Keeps all portraits uniform squares; change to 3 / 4 for taller portraits */
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid var(--lightgray);
+    margin-bottom: 0.5rem;
+  }
+
+  .card-name {
+    font-size: 1.1rem;
+    font-weight: bold;
+    line-height: 1.3;
+  }
+
+  .card-subtitle {
+    font-size: 0.9rem;
+    color: var(--gray);
+    margin-top: 0.15rem;
+  }
+}
+
+/* Responsive adjustments for tablets & phones */
+@media (max-width: 768px) {
+  .wiki-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .wiki-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
