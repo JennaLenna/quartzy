@@ -1,0 +1,1 @@
+**Season 9** is the focal point of the book and the source of a lot of psychological turmoil. I don't want to put anything else until I decide how I want to format this page, so until then, here it is. At least it exists; the rest will come later
