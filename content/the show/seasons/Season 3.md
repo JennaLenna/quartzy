@@ -1,0 +1,1 @@
+Season 3 was the defining point of Mike's career and marked his shift to bigger and more entertaining telivision due to the death of [[Lena Switch]], which occured immmediately after the end of the season.
