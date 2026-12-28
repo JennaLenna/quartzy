@@ -29,8 +29,13 @@ He is very ambitious and driven, marked from an early age by his desire to be su
 ## Biography
 
 ### Early Life
+Leon grew up in Davenport, Iowa, with loving parents who gave him a great life. He was close with his sibling [[Arlo Sandin|Arlo]], who stuggled with being bullied as a kid and frequently relied on Leon for support. They both were extremely loyal to each other and were best friends growing up.
 
-### Expansion of Carreer
+Leon was always popular, but it stemmed less from his personal achievements and more from his ability to make people included. He was sociable, funny, and wasn't ashamed of wanting to be successful. However, he also lacked direction for much of his early teenage years, only knowing that he wanted to do good in the world and become famous in some way. 
+
+During his senior year of high school, Leon was looking for volunteer positions to possibly put on his college applications and began helping with his school's food drives with Arlo. Upon this, he became determined to help everyone receive more donations, and volunteered to shoot promotional videos for it encouraging people to donate. Initially, some videos only received a few to a hundred views, but his experiments with social media sparked an interest in content creation, and he began agressively studying each platform's algorithm, taking note of which introductions, thumbnails, and posting schedules attracted the most viewers. He realized that viewers were more likely to follow interesting people than the charitable organizations themselves, so he put great effort into making himself appear as funny and relatable on camera as possible. Over time, as his following grew, he involved Arlo and their friends from school in his videos, mixing a clickbait-y style with genuine charity work that ended up being memorable enough to continue attracting viewers.
+
+### Expansion of Career
 
 
 ## Relationships
