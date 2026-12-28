@@ -10,6 +10,7 @@ This article is in an early stage and I see no reason to be professional with it
 ### The Seasons
 
 [[Season 1]]
+[[Season 2]]
 [[Season 3]]
 [[Season 4]]
 [[Season 5]]
