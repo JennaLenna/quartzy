@@ -173,7 +173,7 @@ Breeze harbors an immense distrust towards [[Mike Switch|Mike]], having seen wha
 Breeze has been seen antagonizing and annoying [[Connie Byer|Connie]] since the moment they met, but the two of them have also showed signs of friendship throughout their time on [[Season 9]]. When Breeze admits to Connie that she is not actually the one responsible for Marcus's death, she retains her initial relationship with her, marking the first real instance in which she does not avoid someone after sharing sensitive information with them. 
 
 ### Jex
-Breeze and [[Jex Pratt|Jex]] have reportedly not gotten along, and Jex has shown strong signs of hating her due to her unserious attitude towards the show and antagonizement of everyone. She does not seem unaffected by his hatred of her, rather accepting things for what they are. Their relationship never improves over the course of the story. 
+Breeze and [[Jex Pratt|Jex]] have reportedly not gotten along, and Jex has shown strong signs of hating her due to her unserious attitude towards the show and antagonizement of everyone. She is largely unaffected by his hatred of her, rather accepting things for what they are. Their relationship never improves over the course of the story. 
 
 ### Don 
 Breeze retains an immense hatred towards [[Don Harlow|Don]] that does not improve. This is primarily due to Don's relationship as a brother to [[Garrett]], and also his desire to provoke her about what transpired during [[Season 8]]. It remains unconfirmed whether or not Don knew the truth about Breeze's confession. 
