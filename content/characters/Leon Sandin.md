@@ -26,7 +26,7 @@ Leon is fairly tall, with messy auburn hair and dark brown eyes. He typically dr
 
 He is very ambitious and driven, marked from an early age by his desire to be successful and famous. He displays a strong "bad-boy" essence, willing to push the limits and do what others might not. He is loyal to those around him and embodies a generally selfless attitude that fed into his desire to serve and help others. He is extremely extroverted and enjoys being the center of attention. He is widely regarded as someone who can strike up a conversation with just anyone, a title he takes great pride in. Despite his fortune, he rarely shows it off for the sake of it. He is regarded by contestants as usually insensitive to their suffering, earning hard feelings from them throughout his time as a sponsor on [[Ride or Die]].
 
-His ultimate goal is to solve world hunger and make a difference on as large a scale as possible; which fuels into the majority of what he does.
+His ultimate goal is to solve world hunger and make a difference on as large a scale as possible, which fuels into the majority of what he does.
 
 ## Biography
 
