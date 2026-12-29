@@ -20,18 +20,18 @@ title: Season 9
 
 <div class="wiki-grid-3">
   <div class="wiki-card">
-    <img src="../assets/sponsor1.png" alt="Sponsor 1" />
-    <div class="card-name"><a href="../../Characters/Sponsor-1">Sponsor 1 Name</a></div>
+    <img src="../assets/sponsor1.png" alt="Leon Sandin" />
+    <div class="card-name"><a href="../../Characters/Sponsor-1">Leon Sandin</a></div>
     <div class="card-subtitle">Team 1</div>
   </div>
   <div class="wiki-card">
-    <img src="../assets/sponsor2.png" alt="Sponsor 2" />
-    <div class="card-name"><a href="../../Characters/Sponsor-2">Sponsor 2 Name</a></div>
+    <img src="../assets/elle profile.jpg" alt="Elle Switch" />
+    <div class="card-name"><a href="../../Characters/Sponsor-2">Elle Switch</a></div>
     <div class="card-subtitle">Team 2</div>
   </div>
   <div class="wiki-card">
-    <img src="../assets/sponsor3.png" alt="Sponsor 3" />
-    <div class="card-name"><a href="../../Characters/Sponsor-3">Sponsor 3 Name</a></div>
+    <img src="../assets/sponsor3.png" alt="Evander Richards" />
+    <div class="card-name"><a href="../../Characters/Sponsor-3">Evander Richards</a></div>
     <div class="card-subtitle">Team 3</div>
   </div>
 </div>
@@ -39,88 +39,88 @@ title: Season 9
 ---
 
 ## Team 1
-*Sponsor: [[Sponsor 1 Name]]*
+Sponsor: [[Leon Sandin]]
 
 <div class="wiki-grid-4">
   <div class="wiki-card">
-    <img src="../assets/contestant1.png" alt="Contestant 1" />
-    <div class="card-name"><a href="../../Characters/Contestant-1">Contestant 1</a></div>
+    <img src="../assets/default.jpg" alt="Contestant 1" />
+    <div class="card-name"><a href="../../Characters/Contestant-1">Arlo Sandin</a></div>
   </div>
   <div class="wiki-card">
-    <img src="../assets/contestant2.png" alt="Contestant 2" />
-    <div class="card-name"><a href="../../Characters/Contestant-2">Contestant 2</a></div>
+    <img src="../assets/default.jpg" alt="Contestant 2" />
+    <div class="card-name"><a href="../../Characters/Contestant-2">Breeze Wilcox</a></div>
   </div>
   <div class="wiki-card">
-    <img src="../assets/contestant3.png" alt="Contestant 3" />
-    <div class="card-name"><a href="../../Characters/Contestant-3">Contestant 3</a></div>
+    <img src="../assets/default.jpg" alt="Contestant 3" />
+    <div class="card-name"><a href="../../Characters/Contestant-3">Connie Byer</a></div>
   </div>
   <div class="wiki-card">
-    <img src="../assets/contestant4.png" alt="Contestant 4" />
-    <div class="card-name"><a href="../../Characters/Contestant-4">Contestant 4</a></div>
+    <img src="../assets/default.jpg" alt="Contestant 4" />
+    <div class="card-name"><a href="../../Characters/Contestant-4">Jex Pratt</a></div>
   </div>
 </div>
 
-* **[[Sponsor 1 Name]] (Sponsor):** Brief summary of their role, strategy, and dynamic with their team this season.
-* **[[Contestant 1]]:** Summary of their season arc, strengths, and placement.
-* **[[Contestant 2]]:** Summary of their season arc, strengths, and placement.
-* **[[Contestant 3]]:** Summary of their season arc, strengths, and placement.
-* **[[Contestant 4]]:** Summary of their season arc, strengths, and placement.
+**[[Leon Sandin]] (Sponsor):** 
+**[[Arlo Sandin]]:** 
+**[[Breeze Wilcox]]:** 
+**[[Connie Byer]]:** 
+**[[Jex Pratt]]:** 
 
 ## Team 2
-*Sponsor: [[Sponsor 2 Name]]*
+Sponsor: [[Elle Switch]]
 
 <div class="wiki-grid-4">
   <div class="wiki-card">
-    <img src="../assets/contestant1.png" alt="Contestant 1" />
-    <div class="card-name"><a href="../../Characters/Contestant-1">Contestant 1</a></div>
+    <img src="../assets/default.jpg" alt="Contestant 1" />
+    <div class="card-name"><a href="../../Characters/Contestant-1">Don Harlow</a></div>
   </div>
   <div class="wiki-card">
-    <img src="../assets/contestant2.png" alt="Contestant 2" />
-    <div class="card-name"><a href="../../Characters/Contestant-2">Contestant 2</a></div>
+    <img src="../assets/default.jpg" alt="Contestant 2" />
+    <div class="card-name"><a href="../../Characters/Contestant-2">Hyunjin</a></div>
   </div>
   <div class="wiki-card">
-    <img src="../assets/contestant3.png" alt="Contestant 3" />
-    <div class="card-name"><a href="../../Characters/Contestant-3">Contestant 3</a></div>
+    <img src="../assets/default.jpg" alt="Contestant 3" />
+    <div class="card-name"><a href="../../Characters/Contestant-3">Scarlett Ronahni</a></div>
   </div>
   <div class="wiki-card">
-    <img src="../assets/contestant4.png" alt="Contestant 4" />
-    <div class="card-name"><a href="../../Characters/Contestant-4">Contestant 4</a></div>
+    <img src="../assets/default.jpg" alt="Contestant 4" />
+    <div class="card-name"><a href="../../Characters/Contestant-4">Serren</a></div>
   </div>
 </div>
 
-* **[[Sponsor 1 Name]] (Sponsor):** Brief summary of their role, strategy, and dynamic with their team this season.
-* **[[Contestant 1]]:** Summary of their season arc, strengths, and placement.
-* **[[Contestant 2]]:** Summary of their season arc, strengths, and placement.
-* **[[Contestant 3]]:** Summary of their season arc, strengths, and placement.
-* **[[Contestant 4]]:** Summary of their season arc, strengths, and placement.
+**[[Elle Switch]] (Sponsor):**
+**[[Don Harlow]]:** 
+**[[Hyunjin]]:** 
+**[[Scarlett Ronahni]]:** 
+**[[Serren]]:** 
 
 ## Team 3
-*Sponsor: [[Sponsor 3 Name]]*
+Sponsor: [[Evander Richards]]
 
 <div class="wiki-grid-4">
   <div class="wiki-card">
-    <img src="../assets/contestant1.png" alt="Contestant 1" />
-    <div class="card-name"><a href="../../Characters/Contestant-1">Contestant 1</a></div>
+    <img src="../assets/bryker profile.jpg" alt="Contestant 1" />
+    <div class="card-name"><a href="../../Characters/Contestant-1">Bryker Cole</a></div>
   </div>
   <div class="wiki-card">
-    <img src="../assets/contestant2.png" alt="Contestant 2" />
-    <div class="card-name"><a href="../../Characters/Contestant-2">Contestant 2</a></div>
+    <img src="../assets/joanne profile.jpg" alt="Contestant 2" />
+    <div class="card-name"><a href="../../Characters/Contestant-2">Joanne Aofie</a></div>
   </div>
   <div class="wiki-card">
-    <img src="../assets/contestant3.png" alt="Contestant 3" />
-    <div class="card-name"><a href="../../Characters/Contestant-3">Contestant 3</a></div>
+    <img src="../assets/silas profile.jpg" alt="Contestant 3" />
+    <div class="card-name"><a href="../../Characters/Contestant-3">Silas Snow</a></div>
   </div>
   <div class="wiki-card">
-    <img src="../assets/contestant4.png" alt="Contestant 4" />
-    <div class="card-name"><a href="../../Characters/Contestant-4">Contestant 4</a></div>
+    <img src="../assets/default.jpg" alt="Contestant 4" />
+    <div class="card-name"><a href="../../Characters/Contestant-4">Xander Hander</a></div>
   </div>
 </div>
 
-* **[[Sponsor 1 Name]] (Sponsor):** Brief summary of their role, strategy, and dynamic with their team this season.
-* **[[Contestant 1]]:** Summary of their season arc, strengths, and placement.
-* **[[Contestant 2]]:** Summary of their season arc, strengths, and placement.
-* **[[Contestant 3]]:** Summary of their season arc, strengths, and placement.
-* **[[Contestant 4]]:** Summary of their season arc, strengths, and placement.
+**[[Evander Richards]] (Sponsor):**
+**[[Bryker Cole]]:** 
+**[[Joanne Aofie]]:** 
+**[[Silas Snow]]:** 
+**[[Xander Hander]]:** 
 
 ---
 
