@@ -1,6 +1,6 @@
 ## title: Xander Hander
 
-> [!infobox] 
+> [!infobox] Xander Hander
 ![[default.jpg]]
 | **Caption** |  |
 | **Full Name** | Xander Hander |
