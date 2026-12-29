@@ -5,7 +5,7 @@ title: Arlo Sandin
 > [!infobox] Arlo Sandin
 > ![[arlo profile.jpg]]
 > | **Caption** | Being fine |
-> | **Full Name** | Arlo Sandin |
+> | **Full Name** | Arlo Conan Sandin |
 > | **Age** | 22 |
 > | **Gender** | Nonbinary |
 > | **Pronouns** | They/them |
