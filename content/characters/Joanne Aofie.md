@@ -1,7 +1,7 @@
 ## title: Joanne Aofie
 
 > [!infobox] Joanne Aofie
-![[joanne profile.png]]
+![[joanne profile.jpg]]
 | **Caption** | Official team picture |
 | **Full Name** | Joanne Aofie Tess |
 | **Age** | 17 |
