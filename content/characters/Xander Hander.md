@@ -19,6 +19,7 @@
 ---
 
 ## Appearance & Personality
+Xander is a scrawny kid with poofy, slightly curly blond hair and pale green eyes.
 
 ## Biography
 
